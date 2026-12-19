@@ -1,99 +1,63 @@
-# FUTURE_ML_02
-# 📊 Task 2 – Customer Churn Prediction System  
+# Customer Churn Prediction
 
-This project is part of the **Future Interns Machine Learning Internship**.  
-The goal is to build a **Churn Prediction System** that identifies customers at risk of leaving, enabling proactive retention strategies.  
+A supervised machine-learning project developed during the Future Interns Machine Learning Internship. The objective is to identify customers who may be at risk of churn and explore how predictive signals can support retention planning.
 
----
+## Problem
 
-## 🔑 Key Highlights
-- ✅ Built multiple classification models to predict **customer churn**  
-- ✅ Performed **data preprocessing** (handling missing values, encoding, scaling)  
-- ✅ Evaluated models using **Accuracy, Precision, Recall, F1-score**  
-- ✅ Identified the **best-performing model (Random Forest Classifier)**  
-- ✅ Delivered insights for customer retention & business decision-making  
+Customer churn is a classification problem: use historical customer attributes to estimate whether a customer belongs to the churn class. Model predictions can help prioritise further investigation, but should not be treated as certain outcomes.
 
----
+## Workflow
 
-## 📈 Model Performance (Best Model – Random Forest Classifier)
-- **Accuracy**: 79.6%  
-- **Precision**: 73%  
-- **Recall**: 65%  
-- **F1-Score**: 69%  
+1. Inspect and prepare the customer dataset.
+2. Handle missing values and encode categorical features.
+3. Apply feature scaling where required by the model.
+4. Train and compare classification approaches.
+5. Evaluate performance using classification metrics.
+6. Present the selected model through an application interface.
 
----
+## Reported model performance
 
-## 🛠️ Tech Stack
-- Python 🐍  
-- Pandas | NumPy  
-- Scikit-learn  
-- Matplotlib | Seaborn  
+The original project report records the following results for the Random Forest model:
 
----
+| Metric | Result |
+| --- | ---: |
+| Accuracy | 79.6% |
+| Precision | 73% |
+| Recall | 65% |
+| F1-score | 69% |
 
-## 📁 Repository Structure
+These results are dataset- and split-specific. Accuracy alone is not sufficient to assess a churn model; precision, recall, class balance and the cost of false positives and false negatives should also be considered.
+
+## Technology
+
+- Python
+- Pandas and NumPy
+- scikit-learn
+- Matplotlib and Seaborn
+- Streamlit
+
+## Application preview
+
+![Customer churn prediction application](https://github.com/user-attachments/assets/11160ae6-e2d4-42dd-835e-47a3125d823e)
+
+![Customer churn application results](https://github.com/user-attachments/assets/45ad651f-f7dc-40bd-93f8-33b9af079e2e)
+
+## Run locally
+
+```bash
+git clone https://github.com/SheldonDsouzaML/FUTURE_ML_02.git
+cd FUTURE_ML_02
+pip install -r requirements.txt
+streamlit run app.py
 ```
-Customer-Churn-Prediction/
-│
-├── artifacts/
-│   ├── final_best_model.pkl
-│   ├── scaler.pkl
-│   └── model_columns.pkl
-│
-├── data/
-│   └── churn_modelling.csv
-│
-├── reports/
-│   ├── final_churn_report.pdf
-│   └── roc_curves_comparison.png
-│
-├── notebooks/
-│   └── CHURN PREDICTION SYSTEM.ipynb
-│
-├── .gitignore
-├── app.py
-├── README.md
-└── requirements.txt
-```
----
 
-## Screenshots 
-*Customer Churn Prediction System Website*
-<img width="1912" height="1031" alt="Screenshot 2025-09-27 130758" src="https://github.com/user-attachments/assets/11160ae6-e2d4-42dd-835e-47a3125d823e" />
-<img width="1919" height="1030" alt="Screenshot 2025-09-27 130814" src="https://github.com/user-attachments/assets/45ad651f-f7dc-40bd-93f8-33b9af079e2e" />
+If your local checkout uses a different application entry point, use the filename present in the repository.
+
+## Project context
+
+**Programme:** Future Interns — Machine Learning Internship  
+**Project:** Task 2 — Customer Churn Prediction System
 
 ---
 
-## 🚀 How to Run
-1. Clone this repo  
-   ```bash
-   git clone https://github.com/SheldonDsouzaML/FUTURE_ML_02.git
-2. Navigate into the project folder:
-   cd FUTURE_ML_02/code
-
-3. Install dependencies:
-   pip install -r requirements.txt
-
-4.Run the churn modeling script::
-   CHURN PREDICTION SYSTEM.ipynb
-
-4.  Run the Streamlit app:
-    ```bash
-    streamlit run app.py
-    ```
-
-📌 Internship Details
-
-- **Internship Program** : Future Interns – Machine Learning Internship
-
-- **Candidate ID (CIN)** : FIT/SEP25/ML2769
-
-
-- **Task** : Churn Prediction System (Task 2)
-
----
-
-## 👨‍💻 Internship
-This project is part of **Future Interns – Machine Learning Internship**.  
-
----
+Educational project. Model outputs should support, not replace, informed business decisions.
